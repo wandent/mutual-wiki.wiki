@@ -1,1 +1,1 @@
-# [Arquitectura](wiki/arquitecura.md)
+# [Arquitectura](wiki/Arquitecura.md)
